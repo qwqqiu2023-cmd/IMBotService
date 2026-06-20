@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IEIS.IMBotService.Application.Contracts/IEIS.IMBotService.Application.Contracts.csproj" />
+    <Project Path="src/IEIS.IMBotService.Application/IEIS.IMBotService.Application.csproj" />
+    <Project Path="src/IEIS.IMBotService.Domain.Shared/IEIS.IMBotService.Domain.Shared.csproj" />
+    <Project Path="src/IEIS.IMBotService.Domain/IEIS.IMBotService.Domain.csproj" />
+    <Project Path="src/IEIS.IMBotService.EntityFrameworkCore/IEIS.IMBotService.EntityFrameworkCore.csproj" />
+    <Project Path="src/IEIS.IMBotService.HttpApi.Host/IEIS.IMBotService.HttpApi.Host.csproj" />
+    <Project Path="src/IEIS.IMBotService.HttpApi/IEIS.IMBotService.HttpApi.csproj" />
+  </Folder>
+  <Folder Name="/test/" />
+</Solution>

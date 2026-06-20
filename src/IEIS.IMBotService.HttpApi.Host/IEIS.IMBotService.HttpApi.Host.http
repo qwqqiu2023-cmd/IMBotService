@@ -1,0 +1,6 @@
+@IEIS.IMBotService.HttpApi.Host_HostAddress = http://localhost:5050
+
+GET {{IEIS.IMBotService.HttpApi.Host_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

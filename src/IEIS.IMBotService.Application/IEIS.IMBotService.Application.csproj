@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FreeRedis" Version="1.5.5" />
+	<PackageReference Include="IEIS.Abp.EventBus.Redis" Version="10.2.0-lq-5" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.2" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="10.0.2" />
+    <PackageReference Include="NewLife.Core" Version="11.14.2026.402" />
+    <PackageReference Include="Refit" Version="10.1.6" />
+    <PackageReference Include="Volo.Abp.AspNetCore.Mvc.NewtonsoftJson" Version="10.2.0-lq-5" />
+    <PackageReference Include="Volo.Abp.AspNetCore.SignalR" Version="10.2.0-lq-5" />
+    <PackageReference Include="Volo.Abp.Autofac" Version="10.2.0-lq-5" />
+    <PackageReference Include="Volo.Abp.AutoMapper" Version="10.2.0-lq-5" />
+    <PackageReference Include="Volo.Abp.Core" Version="10.2.0-lq-5" />
+    <PackageReference Include="Volo.Abp.Ddd.Application" Version="10.2.0-lq-5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IEIS.IMBotService.Application.Contracts\IEIS.IMBotService.Application.Contracts.csproj" />
+    <ProjectReference Include="..\IEIS.IMBotService.Domain\IEIS.IMBotService.Domain.csproj" />
+    <ProjectReference Include="..\IEIS.IMBotService.EntityFrameworkCore\IEIS.IMBotService.EntityFrameworkCore.csproj" />
+  </ItemGroup>
+
+</Project>

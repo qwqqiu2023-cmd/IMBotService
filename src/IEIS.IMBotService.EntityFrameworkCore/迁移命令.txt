@@ -1,0 +1,2 @@
+Add-Migration bot_v1.0.0 -Context IMBotServiceDbContext -Project IEIS.IMBotService.EntityFrameworkCore -StartupProject IEIS.IMBotService.HttpApi.Host
+Update-Database -Context IMBotServiceDbContext
